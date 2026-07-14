@@ -1,0 +1,13 @@
+docs/.gitkeep
+labs/.gitkeep
+manifests/.gitkeep
+architecture/diagrams/.gitkeep
+architecture/drawio/.gitkeep
+architecture/exported/.gitkeep
+assets/images/.gitkeep
+assets/screenshots/.gitkeep
+scripts/.gitkeep
+troubleshooting/.gitkeep
+cheatsheets/.gitkeep
+best-practices/.gitkeep
+.github/workflows/.gitkeep
